@@ -13,7 +13,7 @@ function. 112705 is `NTL-1` at `[object+0x3760]` with no clamp and never touches
 
 ## Environment
 
-- iPhone17,5 (A19), iOS 27.0.1 (24A446)
+- iPhone17,5 iPhone 16e (A18), iOS 27.0.1 (24A446)
 - `AppleAVE2` 913.43.1 - `__TEXT_EXEC` vmaddr `0xfffffff0086c2270`, fileoff `0xf4000`
 - Encode runs in `videocodecd`; the panic reports that pid
 
