@@ -1,4 +1,3 @@
-```
 # AppleAVE2 NumberOfTemporalLayers: loop-sink OOB write
 
 Kernel OOB write in `com.apple.driver.AppleAVE2` 913.43.1, reachable from an
@@ -179,10 +178,3 @@ Original discovery: Calif / Chollima. `+0x18000` and the 20066 boundary are
 independently public in `SKVLENT/iOS27-Research-Exploits`; the `+0xda78`
 fingerprint is public in `MchinaMd57764/AVETemporalPoC-CVE-2026-112705`. No
 discovery claim is made here.
-```
-
-Three follow-ups so the file doesn't describe something that isn't there:
-
-- `poc/main.m` in the repo is still the old minimal trigger (2435 bytes). Commit the harness or the `Harness` and `Files` sections are wrong.
-- `poc/ave.cfg` doesn't exist. Commit it with the E1 control content, or drop the line.
-- Repo description → `AppleAVE2 NumberOfTemporalLayers loop-sink OOB write, CVE-2026-112705, iOS 27.0.1 (iPhone 16e, A18)`.
