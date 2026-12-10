@@ -1,0 +1,8 @@
+panic(cpu 1 caller 0xfffffff03f3a2f4c): Kernel data abort.
+esr: 0x0000000096000047 (Data Abort Exception 0x24)
+far: 0x0000ffffe975b78000
+x8:  0x0000ffffe975b60000  x10: 0x0000ffffe975b64678
+x9:  0x0000000000004e62    x11: 0x0000000000004e62
+pc:  0xfffffff03f5a62fc    lr: 0xfffffff03f5a62fc
+Panicked task: pid 246 videocodecd
+kext: com.apple.driver.AppleAVE2(913.43.1)
